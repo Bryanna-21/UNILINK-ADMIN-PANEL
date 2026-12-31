@@ -45,6 +45,7 @@ const adminLinks: NavLink[] = [
   { name: "Students", href: "/students", icon: GraduationCap },
   { name: "Lecturers", href: "/lecturers", icon: UserCheck },
   { name: "Users", href: "/users", icon: UserCog },
+  { name: "Roles", href: "/roles", icon: UserCheck },
   { name: "Universities", href: "/universities", icon: Building2 },
   { name: "Analytics", href: "/analytics", icon: BarChart3 },
   { name: "Reports", href: "/reports", icon: ShieldAlert },
@@ -65,6 +66,7 @@ const adminLinks: NavLink[] = [
 const superadminLinks: NavLink[] = [
   { name: "Dashboard", href: "/dashboard", icon: LayoutDashboard },
   { name: "Admin Management", href: "/admins", icon: UserCog, beta: true },
+  { name: "Roles", href: "/roles", icon: UserCheck },
   { name: "Units", href: "/units", icon: BookOpen, beta: true },
   { name: "Universities", href: "/universities", icon: Building2 },
   { name: "Campuses", href: "/campuses", icon: MapPin, beta: true },
